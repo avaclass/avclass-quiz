@@ -1,0 +1,1 @@
+{"name":"avclass/quiz","type":"avclass-plugin","license":"MIT","autoload":{"psr-4":{"AVClassQuiz\\":"src/"}},"require":{"php":">=8.3"}}

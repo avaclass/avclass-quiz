@@ -1,0 +1,5 @@
+{
+  "name":"AVClass Quiz","slug":"quiz","version":"0.1.0","core":"^0.1",
+  "bootstrap":"src/Plugin.php","class":"AVClassQuiz\\Plugin",
+  "description":"Simple quizzes and exams for classes."
+}
